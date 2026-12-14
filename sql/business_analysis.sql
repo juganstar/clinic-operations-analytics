@@ -1,0 +1,1 @@
+﻿SELECT COUNT(*) AS total_no_shows, AVG(duration_minutes) AS average_duration, SUM(duration_minutes) AS potential_lost_minutes, SUM(appointment_fee) AS potential_lost_revenue FROM appointments WHERE status = 'no_show';
