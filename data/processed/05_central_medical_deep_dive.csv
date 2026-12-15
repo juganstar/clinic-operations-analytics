@@ -1,0 +1,6 @@
+"specialty_name","appointment_fee","reminder_attempts","delivered_reminders","failed_reminders","unconfirmed_deliveries","invalid_reminder_timing","no_shows_after_delivery","no_show_rate_after_delivery","potential_lost_revenue"
+General Medicine,50.00,523,390,46,87,0,72,18.46,3600.00
+Dentistry,80.00,436,347,34,55,0,63,18.16,5040.00
+Physiotherapy,45.00,479,358,41,80,0,61,17.04,2745.00
+Nutrition,40.00,451,339,43,69,0,53,15.63,2120.00
+Psychology,65.00,473,363,43,67,0,56,15.43,3640.00

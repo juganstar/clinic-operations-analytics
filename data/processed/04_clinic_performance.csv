@@ -1,0 +1,6 @@
+"clinic_name","total_appointments","total_no_shows","no_show_rate","potential_lost_revenue","reminder_coverage","reminder_failure_rate"
+Central Medical,2900,566,19.52,31070.00,81.45,8.76
+Nova Health,3000,478,15.93,26960.00,79.60,7.96
+WestCare Clinic,3082,405,13.14,22695.00,78.97,7.89
+Atlantic Health,2922,306,10.47,17215.00,79.95,8.69
+Horizon Clinic,3096,247,7.98,13735.00,80.10,8.06

@@ -1,0 +1,7 @@
+"clinic_group","channel","reminder_attempts","delivered","failed","unconfirmed","delivery_rate","failure_rate","no_shows_after_delivery","no_show_rate_after_delivery"
+Central Medical,sms,822,635,65,122,77.25,7.91,117,18.43
+Central Medical,whatsapp,764,570,71,123,74.61,9.29,97,17.02
+Central Medical,email,776,592,71,113,76.29,9.15,91,15.37
+Other clinics,whatsapp,3146,2438,251,457,77.50,7.98,254,10.42
+Other clinics,sms,3221,2492,276,453,77.37,8.57,236,9.47
+Other clinics,email,3271,2520,258,493,77.04,7.89,234,9.29
