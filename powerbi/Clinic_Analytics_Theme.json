@@ -1,0 +1,11 @@
+{
+  "name": "Clinic Analytics | Executive",
+  "dataColors": ["#1E3A5F", "#0D9488", "#D97706", "#64748B", "#B91C1C", "#4385A9", "#7C6A9E", "#94A3B8"],
+  "background": "#FFFFFF",
+  "firstLevelElements": "#172B46",
+  "secondLevelElements": "#475569",
+  "thirdLevelElements": "#E2E8F0",
+  "fourthLevelElements": "#94A3B8",
+  "secondaryBackground": "#F1F5F9",
+  "tableAccent": "#0D9488"
+}

@@ -1,0 +1,14 @@
+"quality_check","issues_found"
+"01 - Missing appointment data",0
+"02 - Duplicate appointment IDs",0
+"03 - Missing patient reference",0
+"04 - Missing professional reference",0
+"05 - Negative appointment fees",0
+"06 - Invalid appointment duration",0
+"07 - Invalid appointment dates",0
+"08 - Invalid appointment status",0
+"09 - Duplicate reminders per appointment",0
+"10 - Orphan reminders",0
+"11 - Invalid reminder status",0
+"12 - Invalid reminder timing",0
+"13 - Overlapping completed appointment pairs",621
