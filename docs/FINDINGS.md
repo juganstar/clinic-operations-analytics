@@ -25,3 +25,13 @@
 - The segment with the highest financial impact is not necessarily the segment with the worst attendance rate.
 - Appointment price is linked to specialty in this synthetic dataset, limiting independent analysis of price effects.
 - Rates include all recorded appointments in the denominator.
+
+## Analysis 03 - Reminder Effectiveness
+
+- Failed reminders: 19.46% no-show rate and EUR 10,680 potential lost revenue.
+- No reminder: 18.97% no-show rate and EUR 30,975 potential lost revenue.
+- Sent reminders: 11.98% no-show rate and EUR 11,740 potential lost revenue.
+- Delivered reminders: 11.13% no-show rate and EUR 58,280 potential lost revenue.
+- Delivered reminders have the lowest no-show rate but the highest absolute loss due to appointment volume.
+- Recommended priorities: investigate reminder coverage, delivery failures, delivery monitoring and other no-show risk factors.
+- Results demonstrate association, not causation. The dataset is synthetic.
